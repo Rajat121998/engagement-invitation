@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+  <defs>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#a6b099"/><stop offset="1" stop-color="#536c57"/></linearGradient>
+    <radialGradient id="pink"><stop stop-color="#f9e7df"/><stop offset=".6" stop-color="#e6aaa8"/><stop offset="1" stop-color="#be757c"/></radialGradient>
+    <radialGradient id="wine"><stop stop-color="#e5a9a9"/><stop offset=".5" stop-color="#aa596a"/><stop offset="1" stop-color="#66263b"/></radialGradient>
+    <radialGradient id="ivory"><stop stop-color="#fffdf4"/><stop offset=".75" stop-color="#eddbc4"/><stop offset="1" stop-color="#c5a776"/></radialGradient>
+    <g id="rose">
+      <path d="M0-51C24-63 49-42 48-21c23 9 24 39 5 55-4 24-32 36-51 23-23 14-53 3-57-20-22-15-21-47 0-57-3-24 27-45 55-31Z" fill="inherit"/>
+      <g stroke="#fff3e9" stroke-opacity=".38" stroke-width="2">
+        <path d="M-39-22C-8-47 35-31 37-1M38 3C47 32 5 48-16 35M-17 34C-48 19-35-14-15-18M-16-18C8-33 29-8 21 10M20 10C11 33-19 24-18 6M-18 6C-18-9 3-17 11-3M11-3C18 10-1 19-7 7"/>
+      </g>
+      <path d="M-5-5c9-9 20 2 9 11-10 8-17-6-9-11Z" fill="#9b6b65" opacity=".35"/>
+    </g>
+    <g id="sprig" stroke="#768b6e" stroke-width="2">
+      <path d="M0 0C35-37 25-100 54-146"/>
+      <g fill="url(#leaf)" stroke-width=".8">
+        <path d="M10-18C-12-28-17-50-4-62c19 10 22 28 14 44Z"/>
+        <path d="M20-44c25 0 40-18 37-33-23-1-35 10-37 33Z"/>
+        <path d="M27-70C7-80 4-99 16-111c17 10 19 27 11 41Z"/>
+        <path d="M35-100c24 0 36-15 34-30-21 0-32 11-34 30Z"/>
+        <path d="M47-130c-15-11-16-27-6-37 14 9 17 25 6 37Z"/>
+      </g>
+    </g>
+  </defs>
+  <g opacity=".9">
+    <use href="#sprig" transform="translate(181 226) rotate(-104) scale(1.25)"/>
+    <use href="#sprig" transform="translate(211 218) rotate(-60) scale(1.5)"/>
+    <use href="#sprig" transform="translate(190 244) rotate(34) scale(1.65)"/>
+    <use href="#sprig" transform="translate(252 213) rotate(73) scale(1.45)"/>
+    <use href="#sprig" transform="translate(130 193) rotate(-120)"/>
+    <use href="#sprig" transform="translate(284 179) rotate(103)"/>
+    <g stroke="#c2a267" stroke-width="1.2">
+      <path d="M165 225Q77 205 26 106M225 221Q315 272 370 368M261 203Q361 196 433 114"/>
+      <g fill="#dbc18d">
+        <ellipse cx="39" cy="132" rx="5" ry="12" transform="rotate(-35 39 132)"/>
+        <ellipse cx="70" cy="171" rx="5" ry="12" transform="rotate(48 70 171)"/>
+        <ellipse cx="105" cy="199" rx="5" ry="12" transform="rotate(-65 105 199)"/>
+        <ellipse cx="324" cy="285" rx="5" ry="12" transform="rotate(45 324 285)"/>
+        <ellipse cx="351" cy="329" rx="5" ry="12" transform="rotate(-35 351 329)"/>
+        <ellipse cx="379" cy="162" rx="5" ry="12" transform="rotate(60 379 162)"/>
+        <ellipse cx="411" cy="135" rx="5" ry="12" transform="rotate(-25 411 135)"/>
+      </g>
+    </g>
+  </g>
+  <use href="#rose" fill="url(#ivory)" transform="translate(125 127) rotate(-20) scale(.83)"/>
+  <use href="#rose" fill="url(#wine)" transform="translate(265 130) rotate(15) scale(.91)"/>
+  <use href="#rose" fill="url(#pink)" transform="translate(185 209) rotate(-12) scale(1.2)"/>
+  <use href="#rose" fill="url(#ivory)" transform="translate(277 230) rotate(32) scale(.75)"/>
+  <use href="#rose" fill="url(#wine)" transform="translate(110 247) rotate(8) scale(.6)"/>
+  <use href="#rose" fill="url(#pink)" transform="translate(299 171) rotate(45) scale(.52)"/>
+  <g fill="#f7efe0" stroke="#cfb583" stroke-width=".7">
+    <circle cx="56" cy="212" r="7"/><circle cx="62" cy="232" r="5"/><circle cx="42" cy="228" r="4"/>
+    <circle cx="317" cy="282" r="7"/><circle cx="335" cy="287" r="5"/><circle cx="325" cy="302" r="4"/>
+    <circle cx="186" cy="92" r="6"/><circle cx="199" cy="78" r="4"/><circle cx="173" cy="78" r="4"/>
+  </g>
+</svg>

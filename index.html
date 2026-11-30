@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#64283d">
+  <meta name="description" content="You are invited to the engagement of Rajat Gupta and Muskan Porwal, 25 January 2027 at 2 PM IST in Etawah.">
+  <title>Rajat &amp; Muskan · A beautiful beginning</title>
+  <link rel="stylesheet" href="invitation.css">
+  <script src="invitation.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="flourish" viewBox="0 0 180 45">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M5 24h52c15 0 25-6 33-16 8 10 18 16 33 16h52M57 24c-7-19-24-21-29-10-4 10 11 14 14 5M123 24c7-19 24-21 29-10 4 10-11 14-14 5M73 29q17 17 34 0m-17-14 7 10-7 10-7-10Z"/>
+          <circle cx="5" cy="24" r="2"/><circle cx="175" cy="24" r="2"/>
+        </g>
+      </symbol>
+      <symbol id="rings" viewBox="0 0 150 105">
+        <g fill="none" stroke="currentColor" stroke-width="3">
+          <circle cx="52" cy="64" r="31"/><circle cx="99" cy="64" r="31"/>
+          <circle cx="52" cy="64" r="26" stroke-width=".6"/><circle cx="99" cy="64" r="26" stroke-width=".6"/>
+          <path d="m88 22 11-12 11 12-11 13Zm0 0h22m-11-12v25M42 20l-5-9m19 7 3-9m-32 22-8-5M129 50l7-4m-5 25 8 2"/>
+        </g>
+      </symbol>
+      <symbol id="calendar" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2v6m8-6v6m-9 7h3m4 0h3m-10 3h3"/></g>
+      </symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 3"/></g></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M19 10c0 6-7 12-7 12S5 16 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+    </defs>
+  </svg>
+
+  <div class="cover" id="cover" hidden role="dialog" aria-modal="true" aria-label="Open Rajat and Muskan’s engagement invitation">
+    <div class="cover-leaf left" aria-hidden="true">
+      <img class="flower tl" src="assets/florals.svg" alt="">
+      <img class="flower bl" src="assets/florals.svg" alt="">
+    </div>
+    <div class="cover-leaf right" aria-hidden="true">
+      <img class="flower tr" src="assets/florals.svg" alt="">
+      <img class="flower br" src="assets/florals.svg" alt="">
+    </div>
+    <div class="cover-inner">
+      <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+      <p class="eyebrow">A little invitation. A lifetime of love.</p>
+      <h2 class="cover-title script"><span>Rajat</span> <span class="amp">&amp;</span> <span>Muskan</span></h2>
+      <p class="cover-hindi" lang="hi">रजत और मुस्कान की सगाई</p>
+      <div class="divider"></div>
+      <p class="cover-date">25 JANUARY 2027 · ETAWAH</p>
+      <button class="seal" id="open-invitation" type="button" aria-label="Open invitation with background music">
+        <span class="script" aria-hidden="true">R &amp; M</span><span class="eyebrow">Tap to open</span>
+      </button>
+      <p class="open-hint">Open the invitation · soft music will begin</p>
+    </div>
+  </div>
+
+  <main class="invitation" id="invitation">
+    <nav class="navigation" aria-label="Invitation sections">
+      <a class="nav-monogram script" href="#home" aria-label="Rajat and Muskan, home">R &amp; M</a>
+      <div class="nav-links"><a href="#couple">The couple</a><a href="#celebration">Celebration</a><a href="#venue">Venue</a></div>
+    </nav>
+    <section class="hero" id="home" aria-labelledby="couple-names">
+      <img class="flower tl" src="assets/florals.svg" alt="">
+      <img class="flower tr" src="assets/florals.svg" alt="">
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="blessing" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+          <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+          <p class="eyebrow">The engagement of</p>
+          <h1 class="names script" id="couple-names"><span>Rajat</span><span class="amp">&amp;</span><span>Muskan</span></h1>
+          <p class="hero-hindi" lang="hi">रजत गुप्ता एवं मुस्कान पोरवाल<br>एक खूबसूरत शुरुआत</p>
+          <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+          <p class="date-line"><time datetime="2027-01-25">25 JANUARY 2027</time></p>
+          <p class="hero-location">2:00 PM IST &nbsp; · &nbsp; ETAWAH</p>
+          <a class="explore" href="#welcome">Scroll to explore <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-art">
+          <img class="engagement-animation" src="assets/engagement.svg" alt="Animated decorative scene of the groom placing a sparkling engagement ring on the bride’s finger; illustrated characters, not portraits of Rajat and Muskan." width="600" height="680">
+          <figcaption class="script">A ring. A promise. Forever.</figcaption>
+          <a class="explore" href="#welcome">Scroll to explore <span aria-hidden="true">↓</span></a>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section welcome" id="welcome" aria-labelledby="welcome-title">
+      <div class="section-heading" data-reveal>
+        <p class="script">With love &amp; blessings</p>
+        <h2 id="welcome-title">You’re warmly invited</h2>
+        <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+      </div>
+      <div data-reveal>
+        <p class="body-copy">Together with our families, we invite you to celebrate our engagement — a day of happy hearts, exchanged rings, and the beginning of our forever.</p>
+        <div class="divider"></div>
+        <p class="hindi-copy" lang="hi">परिवार के आशीर्वाद और अपार खुशी के साथ, हम आपको अपने सगाई समारोह में सादर आमंत्रित करते हैं। जीवन के इस नए अध्याय की शुरुआत में आपकी उपस्थिति और शुभाशीष हमारे लिए अनमोल होंगे।</p>
+      </div>
+    </section>
+
+    <section class="section couple-section" id="couple" aria-labelledby="meet-title">
+      <div class="section-heading" data-reveal><p class="script">Meet the couple</p><h2 id="meet-title">Made for each other</h2><p>Two hearts, two families, and a beautiful new chapter.</p></div>
+      <div class="portrait-grid">
+        <article class="person" data-reveal>
+          <div class="portrait-wrap">
+            <div class="photo-window">
+              <div class="photo-placeholder" id="groom-placeholder"><span class="script" aria-hidden="true">R</span><p>Rajat’s portrait<br>Photo to be added</p></div>
+              <img class="photo" id="groom-photo" alt="Rajat Gupta" hidden loading="lazy">
+            </div>
+            <img class="portrait-flower" src="assets/florals.svg" alt="">
+          </div>
+          <p class="photo-error" id="groom-error" role="status" hidden></p>
+          <p class="eyebrow">The groom-to-be</p><h3>Rajat Gupta</h3><p class="hindi-name" lang="hi">रजत गुप्ता</p>
+        </article>
+        <article class="person" data-reveal>
+          <div class="portrait-wrap">
+            <div class="photo-window">
+              <div class="photo-placeholder" id="bride-placeholder"><span class="script" aria-hidden="true">M</span><p>Muskan’s portrait<br>Photo to be added</p></div>
+              <img class="photo" id="bride-photo" alt="Muskan Porwal" hidden loading="lazy">
+            </div>
+            <img class="portrait-flower" src="assets/florals.svg" alt="">
+          </div>
+          <p class="photo-error" id="bride-error" role="status" hidden></p>
+          <p class="eyebrow">The bride-to-be</p><h3>Muskan Porwal</h3><p class="hindi-name" lang="hi">मुस्कान पोरवाल</p>
+        </article>
+      </div>
+      <p class="quote script" data-reveal>“And so, our forever begins.”</p>
+    </section>
+
+    <section class="section details-section" id="celebration" aria-labelledby="celebration-title">
+      <div class="section-heading" data-reveal><p class="script">Let the celebrations begin</p><h2 id="celebration-title">Our engagement day</h2><p>A celebration of love, laughter, and your blessings.</p></div>
+      <article class="event-card" data-reveal>
+        <div class="event-art" aria-hidden="true">
+          <img class="flower bl" src="assets/florals.svg" alt="">
+          <img class="flower tr" src="assets/florals.svg" alt="">
+          <div class="ring-scene"><svg class="rings"><use href="#rings"/></svg><p class="script">A promise of forever</p></div>
+        </div>
+        <div class="event-info">
+          <p class="eyebrow">Save the date</p><h3>Engagement Ceremony</h3><p class="hindi-title" lang="hi">सगाई समारोह</p>
+          <div class="detail-row"><svg aria-hidden="true"><use href="#calendar"/></svg><div><p><time datetime="2027-01-25">25 January 2027</time></p><small lang="hi">२५ जनवरी २०२७</small></div></div>
+          <div class="detail-row"><svg aria-hidden="true"><use href="#clock"/></svg><div><p><time datetime="2027-01-25T14:00:00+05:30">2:00 PM IST</time></p><small lang="hi">दोपहर २ बजे</small></div></div>
+          <div class="detail-row"><svg aria-hidden="true"><use href="#pin"/></svg><div><p>Etawah</p><small>Exact venue to be announced</small></div></div>
+          <button class="button" id="calendar-button" type="button" hidden><span aria-hidden="true">＋</span> Add to calendar</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="section scratch-section" id="scratch-section" aria-labelledby="scratch-title" hidden>
+      <div class="section-heading" data-reveal><p class="script">A little surprise</p><h2 id="scratch-title">A date to remember</h2><p>Swipe across the golden card to reveal our special day.</p></div>
+      <div class="scratch-card" id="scratch-card">
+        <p class="eyebrow">Our beautiful beginning</p><h3>25 January 2027</h3><p>2:00 PM IST · Etawah</p><p lang="hi">सगाई समारोह</p>
+        <canvas id="scratch-canvas" aria-hidden="true"></canvas>
+      </div>
+      <button class="reveal-button" id="reveal-date" type="button" aria-controls="scratch-card">Or tap to reveal the date</button>
+      <p class="reveal-message script" id="reveal-message" role="status" hidden>Let the celebrations begin!</p>
+    </section>
+
+    <section class="section countdown-section" id="countdown-section" aria-labelledby="countdown-title" hidden>
+      <div class="section-heading" data-reveal><p class="script">Counting the moments</p><h2 id="countdown-title">Until our forever begins</h2><p>Every day brings us a little closer.</p></div>
+      <div class="countdown" id="countdown" role="timer" aria-label="Time until the engagement">
+        <div><strong id="days">00</strong><span>Days</span></div><div><strong id="hours">00</strong><span>Hours</span></div><div><strong id="minutes">00</strong><span>Minutes</span></div><div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="countdown-message" id="countdown-message" lang="hi">आपके साथ इस खुशी को बाँटने का इंतज़ार है।</p>
+    </section>
+
+    <section class="section venue-section" id="venue" aria-labelledby="venue-title">
+      <div class="section-heading" data-reveal><p class="script">Join us here</p><h2 id="venue-title">The venue</h2><p>We look forward to celebrating with you in Etawah.</p></div>
+      <article class="venue-card" data-reveal>
+        <div class="venue-window">
+          <div class="venue-placeholder" id="venue-placeholder">
+            <svg viewBox="0 0 360 210" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M24 188h312M55 188V95h64v93m122 0V95h64v93M119 188V65h122v123M149 188v-47a31 31 0 0 1 62 0v47M149 65c0-36 31-50 31-50s31 14 31 50M48 95l39-26 39 26m108 0 39-26 39 26M136 65h88M180 15V4m-6 9h12"/>
+                <path d="M68 128h38m-38 16h38m148-16h38m-38 16h38M137 86h86"/>
+                <path d="M79 188v-23a8 8 0 0 1 16 0v23m170 0v-23a8 8 0 0 1 16 0v23"/>
+              </g>
+              <g fill="currentColor" opacity=".13"><path d="M119 188V65h122v123h-30v-47a31 31 0 0 0-62 0v47Z"/><path d="M55 188V95h64v93Zm186 0V95h64v93Z"/></g>
+            </svg>
+            <p>VENUE PHOTO · TO BE ADDED</p>
+          </div>
+          <img class="photo" id="venue-photo" alt="Engagement venue" hidden loading="lazy">
+        </div>
+        <div class="venue-info">
+          <p class="eyebrow">Engagement venue</p><h3>Etawah <span lang="hi">· इटावा</span></h3>
+          <p class="venue-note">The venue name and complete address will be shared soon.</p>
+          <p lang="hi">समारोह स्थल का पूरा पता जल्द साझा किया जाएगा।</p>
+          <p class="venue-note">25 January 2027 · 2:00 PM IST</p>
+          <a class="button secondary" id="directions-link" hidden target="_blank" rel="noopener noreferrer">Get directions</a>
+          <p class="photo-error" id="venue-error" role="status" hidden></p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="closing">
+      <img class="flower bl" src="assets/florals.svg" alt=""><img class="flower br" src="assets/florals.svg" alt="">
+      <div class="closing-inner" data-reveal>
+        <svg class="flourish" aria-hidden="true"><use href="#flourish"/></svg>
+        <h2>Your presence is our greatest gift</h2>
+        <p>Come for the celebration. Stay for the memories.<br>We can’t wait to share this special day with you.</p>
+        <p lang="hi">आपकी उपस्थिति हमारी खुशियों को और भी खास बनाएगी।</p>
+        <p class="signature script">Rajat &amp; Muskan</p>
+        <p class="eyebrow">25 January 2027 · Etawah</p>
+      </div>
+    </footer>
+  </main>
+
+  <div class="petal-layer" id="petals" aria-hidden="true"></div>
+  <div class="music-control" id="music-control" hidden>
+    <span class="music-label" id="music-label">Music off</span>
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Play background music" aria-pressed="false"><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  </div>
+  <p class="music-status" id="music-status" role="status" hidden></p>
+  <noscript><p>The full invitation is above. Enable JavaScript for music, the opening animation, countdown, and calendar download. The photos are placeholders until the couple’s photos are added.</p></noscript>
+</body>
+</html>
