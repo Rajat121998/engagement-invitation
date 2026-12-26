@@ -2,11 +2,9 @@
 
 // Use relative asset paths so the invitation also works under a GitHub Pages project URL.
 const invitationMedia = {
-  groomPhoto: "",
-  bridePhoto: "",
   venuePhoto: "",
   musicFile: "", // Empty uses the original instrumental; set to "assets/music.mp3" to replace it.
-  directionsUrl: "" // Add the confirmed venue's Google Maps link, not just a city pin.
+  directionsUrl: "https://maps.app.goo.gl/Fcgsg5evXfxWjUko7"
 };
 
 (() => {
@@ -185,7 +183,7 @@ const invitationMedia = {
     }
   });
 
-  for (const [kind, path] of [["groom", invitationMedia.groomPhoto], ["bride", invitationMedia.bridePhoto], ["venue", invitationMedia.venuePhoto]]) {
+  for (const [kind, path] of [["venue", invitationMedia.venuePhoto]]) {
     if (!path) continue;
     const photo = byId(kind + "-photo");
     photo.loading = "eager";
@@ -217,7 +215,7 @@ const invitationMedia = {
     }
   }
 
-  const eventTimestamp = Date.parse("2027-01-25T14:00:00+05:30");
+  const eventTimestamp = Date.parse("2027-01-22T14:00:00+05:30");
   const units = ["days", "hours", "minutes", "seconds"].map(byId);
   function updateCountdown() {
     const remaining = Math.max(0, Math.floor((eventTimestamp - Date.now()) / 1000));
@@ -239,11 +237,11 @@ const invitationMedia = {
   byId("calendar-button").hidden = false;
   byId("calendar-button").addEventListener("click", () => {
     const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
-    const calendar = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Rajat and Muskan//Engagement//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:rajat-muskan-engagement-20270125@invitation.local", "DTSTAMP:" + stamp, "DTSTART:20270125T083000Z", "SUMMARY:Rajat Gupta & Muskan Porwal - Engagement", "LOCATION:Etawah - exact venue to be announced", "DESCRIPTION:Engagement ceremony at 2 PM IST. Exact venue to be announced.", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
+    const calendar = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Rajat and Shruti//Engagement//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:rajat-shruti-engagement-20270122@invitation.local", "DTSTAMP:" + stamp, "DTSTART:20270122T083000Z", "SUMMARY:Rajat Gupta & Shruti - Engagement", "LOCATION:Paradise Grand Hotel & Resort, Etawah", "DESCRIPTION:Engagement ceremony at 2 PM IST at Paradise Grand Hotel & Resort, Etawah.", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
     const url = URL.createObjectURL(new Blob([calendar], { type: "text/calendar;charset=utf-8" }));
     const link = document.createElement("a");
     link.href = url;
-    link.download = "rajat-muskan-engagement.ics";
+    link.download = "rajat-shruti-engagement.ics";
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -304,8 +302,8 @@ const invitationMedia = {
     if (revealed) return;
     revealed = true;
     scratchCard.classList.add("revealed");
-    byId("reveal-date").textContent = "25 January 2027 · 2:00 PM IST";
-    byId("reveal-date").setAttribute("aria-label", "Date revealed: 25 January 2027 at 2 PM IST");
+    byId("reveal-date").textContent = "22 January 2027 · 2:00 PM IST";
+    byId("reveal-date").setAttribute("aria-label", "Date revealed: 22 January 2027 at 2 PM IST");
     if (celebrate) {
       byId("reveal-message").hidden = false;
       celebrateDate();
@@ -330,7 +328,7 @@ const invitationMedia = {
     ctx.fillStyle = "#624628";
     ctx.textAlign = "center";
     ctx.font = "italic 37px Georgia";
-    ctx.fillText("R & M", width / 2, height / 2 - 14);
+    ctx.fillText("R & S", width / 2, height / 2 - 14);
     ctx.font = "11px Arial";
     ctx.fillText("SCRATCH TO REVEAL OUR SPECIAL DAY", width / 2, height / 2 + 24);
   }
