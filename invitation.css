@@ -69,7 +69,10 @@ h2 { font-size: clamp(36px, 6vw, 53px); font-weight: 500; color: var(--wine); li
 .names .amp { font-size: .48em; color: var(--gold); margin: 2px 0; }
 .hero-hindi { color: #8e6168; font-size: 16px; line-height: 1.9; margin: 23px 0; }
 .hero-art { margin: 0; position: relative; }
-.hero-art img { width: 100%; max-width: 480px; margin: 0 auto; filter: drop-shadow(0 20px 20px #8b576c1c); }
+.hero-artwork { position: relative; width: min(100%, 480px); aspect-ratio: 600 / 680; margin: 0 auto; filter: drop-shadow(0 20px 20px #8b576c1c); }
+.hero-artwork img { position: absolute; display: block; object-fit: contain; }
+.hero-arch { inset: 0; width: 100%; height: 100%; }
+.hero-couple { left: 20%; top: 15%; width: 60%; height: 73%; object-fit: contain; }
 .hero-art figcaption { color: #8f6671; font-size: 21px; margin-top: 12px; }
 .date-line { font: 12px/1.8 Arial, sans-serif; letter-spacing: .17em; color: var(--wine); margin: 20px 0 9px; }
 .hero-location { font: 10px/1.8 Arial, sans-serif; letter-spacing: .12em; color: #86656a; }
@@ -78,25 +81,7 @@ h2 { font-size: clamp(36px, 6vw, 53px); font-weight: 500; color: var(--wine); li
 .welcome { padding-bottom: 60px; }
 .body-copy { max-width: 650px; margin: 0 auto; color: #75585e; font-size: 22px; line-height: 1.8; }
 .hindi-copy { max-width: 620px; margin: 20px auto 0; color: #886b70; font-size: 16px; line-height: 2.1; }
-.couple-section { background: linear-gradient(#fffaf3, #f8eee5); }
-.portrait-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 65px; max-width: 820px; margin: 0 auto; }
-.person { position: relative; }
-.portrait-wrap { position: relative; padding: 10px; margin: 0 auto; width: 100%; max-width: 310px; border: 1px solid #ba965f; border-radius: 155px 155px 8px 8px; background: #fffaf3; box-shadow: 0 18px 50px #9f6b7012; }
-.portrait-wrap::after { content: ""; position: absolute; inset: 5px; border: 1px solid #bca16a50; border-radius: inherit; pointer-events: none; }
-.photo-window { position: relative; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 145px 145px 3px 3px; background: linear-gradient(155deg, #f3ddd0, #e3c3b7); display: grid; place-items: center; }
-.person:nth-child(2) .photo-window { background: linear-gradient(155deg, #f3dcde, #d6afb7); }
-.photo-window::before { content: ""; position: absolute; inset: 30px 25px 0; border: 1px solid #fff9ef85; border-radius: 130px 130px 0 0; }
-.photo-window .photo { position: absolute; width: 100%; height: 100%; object-fit: cover; z-index: 2; }
-.photo-placeholder { text-align: center; position: relative; z-index: 1; width: 100%; padding: 20px; }
-.photo-placeholder .script { font-size: 115px; color: #a3776c; display: block; line-height: 1.2; }
-.photo-placeholder p { font: 9px/1.9 Arial, sans-serif; letter-spacing: .13em; color: #7f5d59; margin: 12px 0 0; text-transform: uppercase; }
-.portrait-flower { width: 195px; position: absolute; bottom: -70px; right: -65px; z-index: 3; pointer-events: none; transform: rotate(-15deg); }
-.person:nth-child(2) .portrait-flower { left: -65px; right: auto; transform: scaleX(-1) rotate(-15deg); }
-.person .eyebrow { margin: 36px 0 7px; color: #94634f; }
-.person h3 { font-size: 34px; font-weight: 500; margin: 0 0 5px; color: var(--wine); }
-.person .hindi-name { font-size: 15px; color: #8c6a6f; margin: 0; }
 .photo-error { margin: 8px auto; font: 12px/1.6 Arial, sans-serif; color: #913c48; max-width: 300px; }
-.quote { margin: 60px 0 0; color: #9b6c78; font-size: 29px; }
 .details-section { background: #f4e2df; }
 .event-card { display: grid; grid-template-columns: .85fr 1fr; max-width: 900px; margin: 0 auto; border: 1px solid #cba87885; border-radius: 22px; overflow: hidden; background: #fffaf5; box-shadow: 0 24px 50px #7137430d; }
 .event-art { position: relative; display: grid; place-items: center; background: radial-gradient(ellipse, #fbedd8, #edcdc2); min-height: 360px; padding: 30px; overflow: hidden; }
@@ -199,7 +184,7 @@ noscript p { text-align: center; padding: 15px; font: 13px/1.8 Arial, sans-serif
   .hero .flower.tl { left: -100px; top: -60px; }
   .hero .flower.tr { right: -100px; top: -60px; }
   .hero-art { margin-top: 2px; }
-  .hero-art img { max-width: 320px; }
+  .hero-artwork { width: min(100%, 320px); }
   .hero-art figcaption { font-size: 21px; margin-top: 0; }
   .names { font-size: 66px; line-height: 1.05; }
   .hero-hindi { margin: 15px 0; font-size: 14px; }
@@ -209,10 +194,6 @@ noscript p { text-align: center; padding: 15px; font: 13px/1.8 Arial, sans-serif
   .explore { margin-top: 15px; }
   .hero-copy .explore { display: none; }
   .hero-art .explore { display: inline-flex; }
-  .portrait-grid { gap: 35px; }
-  .portrait-flower { width: 140px; bottom: -52px; right: -45px; }
-  .person:nth-child(2) .portrait-flower { left: -45px; }
-  .person h3 { font-size: 27px; }
   .event-card, .venue-card { grid-template-columns: 1fr; max-width: 480px; }
   .event-art { min-height: 230px; }
   .event-art .script { font-size: 31px; margin-top: 15px; }
@@ -244,11 +225,6 @@ noscript p { text-align: center; padding: 15px; font: 13px/1.8 Arial, sans-serif
   .cover .eyebrow { margin: 10px 0 14px; font-size: 9px; }
   .cover-hindi { font-size: 14px; margin: 13px 0; }
   .cover-date { font-size: 10px; margin: 21px 0 27px; }
-  .portrait-grid { grid-template-columns: 1fr; gap: 45px; max-width: 270px; }
-  .person h3 { font-size: 32px; }
-  .photo-placeholder .script { font-size: 110px; }
-  .portrait-flower { width: 180px; bottom: -64px; right: -55px; }
-  .person:nth-child(2) .portrait-flower { left: -55px; }
   .music-label { display: none; }
   .music-control { right: 16px; }
   .music-toggle { width: 49px; height: 49px; }
@@ -269,10 +245,7 @@ noscript p { text-align: center; padding: 15px; font: 13px/1.8 Arial, sans-serif
   .will-reveal { opacity: 1; transform: none; }
   .hero { min-height: auto; padding: 30px; }
   .hero-content { grid-template-columns: 1fr 1fr; }
-  .hero-art img { max-width: 220px; }
+  .hero-artwork { width: 220px; }
   .names { font-size: 54px; }
   .section, .closing { padding: 25px; break-inside: avoid; }
-  .portrait-grid { grid-template-columns: 1fr 1fr; }
-  .photo-window { max-height: 220px; }
-  .portrait-flower { width: 110px; }
 }

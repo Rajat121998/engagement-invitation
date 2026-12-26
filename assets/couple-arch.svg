@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Rajat and Shruti beneath a floral arch</title>
+  <desc id="description">An empty decorative floral arch in warm ivory, blush, burgundy, and gold, designed as a background for the couple portrait.</desc>
+  <defs>
+    <radialGradient id="scene" cx=".5" cy=".3" r=".8"><stop stop-color="#fffaf0"/><stop offset=".68" stop-color="#f4ded7"/><stop offset="1" stop-color="#dfb7b0"/></radialGradient>
+    <linearGradient id="gold" x2="1" y2=".3"><stop stop-color="#98703d"/><stop offset=".45" stop-color="#f2dca7"/><stop offset="1" stop-color="#ae8246"/></linearGradient>
+    <linearGradient id="ivory" x2="1" y2=".2"><stop stop-color="#b79565"/><stop offset=".45" stop-color="#fff4dc"/><stop offset="1" stop-color="#c5a16b"/></linearGradient>
+    <linearGradient id="wine" x2="1" y2=".2"><stop stop-color="#4f2034"/><stop offset=".5" stop-color="#a65068"/><stop offset="1" stop-color="#57243a"/></linearGradient>
+    <radialGradient id="skin" cx=".35" cy=".25" r=".9"><stop stop-color="#ffe4c9"/><stop offset="1" stop-color="#cb8d73"/></radialGradient>
+    <linearGradient id="hair" x2=".8" y2="1"><stop stop-color="#61403a"/><stop offset="1" stop-color="#271f27"/></linearGradient>
+    <pattern id="embroidery" width="26" height="34" patternUnits="userSpaceOnUse"><path d="m13 5 5 8-5 8-5-8Zm0 13v11" stroke="#edcf91" stroke-width="1" opacity=".65"/><circle cx="13" cy="13" r="1.5" fill="#f6e1b4"/></pattern>
+    <g id="blossom"><path d="M0-13c7-5 14 0 12 7 8 3 7 11 1 15-3 7-11 8-15 2-7 5-14 1-14-6-7-5-4-13 3-14-1-7 7-11 13-4Z" fill="#d89ca3" stroke="#b77888" stroke-width=".8"/><circle r="4" fill="#e9c989"/><circle r="1.5" fill="#fff4d9"/></g>
+    <g id="leaf"><path d="M0 0C-18-8-20-24-12-32 4-26 8-12 0 0Zm2 2C7-18 20-23 29-17 25-2 13 5 2 2Z" fill="#849477" stroke="#66775f" stroke-width=".7"/></g>
+  </defs>
+
+  <path d="M52 620V285C52 143 158 40 300 40s248 103 248 245v335Z" fill="url(#scene)"/>
+  <path d="M37 620V286C37 132 151 24 300 24s263 108 263 262v334M66 620V285C66 154 164 53 300 53s234 101 234 232v335" stroke="url(#gold)" stroke-width="1.7"/>
+  <path d="M52 551h496" stroke="#bd9465" stroke-opacity=".25"/>
+  <ellipse cx="300" cy="620" rx="208" ry="20" fill="#8c5662" opacity=".12"/>
+
+  <!-- Floral arch -->
+  <use href="#leaf" transform="translate(93 224) rotate(-20) scale(1.05)"/>
+  <use href="#leaf" transform="translate(122 164) rotate(15) scale(.85)"/>
+  <use href="#leaf" transform="translate(158 112) rotate(-28) scale(.8)"/>
+  <use href="#leaf" transform="translate(507 224) scale(-1.05 1.05) rotate(-20)"/>
+  <use href="#leaf" transform="translate(478 164) scale(-.85 .85) rotate(15)"/>
+  <use href="#leaf" transform="translate(442 112) scale(-.8 .8) rotate(-28)"/>
+  <use href="#blossom" transform="translate(111 199) scale(1.7)"/><use href="#blossom" transform="translate(151 132) scale(1.15)"/><use href="#blossom" transform="translate(190 92) scale(.9)"/>
+  <use href="#blossom" transform="translate(489 199) scale(1.7)"/><use href="#blossom" transform="translate(449 132) scale(1.15)"/><use href="#blossom" transform="translate(410 92) scale(.9)"/>
+  <use href="#blossom" transform="translate(300 62) scale(1.25)"/>
+  <path d="M121 279c24-121 92-188 179-188s155 67 179 188" stroke="url(#gold)" stroke-width="1.3" stroke-dasharray="2 8" opacity=".8"/>
+
+  <g opacity=".85"><use href="#blossom" transform="translate(90 493) scale(.75)"/><use href="#blossom" transform="translate(510 493) scale(.75)"/><use href="#leaf" transform="translate(95 520) rotate(-20) scale(.65)"/><use href="#leaf" transform="translate(505 520) scale(-.65 .65) rotate(-20)"/></g>
+</svg>

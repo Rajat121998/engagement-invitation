@@ -3,15 +3,10 @@ ENGAGEMENT INVITATION
 Open index.html in a browser. No installation, framework, or paid service is
 needed. All fonts and artwork are included locally.
 
-PHOTOS
-Put your photos in assets/, then edit invitationMedia in invitation.js:
-  groomPhoto: "assets/groom.jpg"
-  bridePhoto: "assets/bride.jpg"
-  venuePhoto: "assets/venue.jpg"
-
-Use portrait-oriented couple photos and a landscape venue photo. The portraits
-are cropped to fill their frames. Until photos are configured, labelled
-placeholders are shown. No uploaded photos are stored by this website.
+VENUE PHOTO
+To add a venue photo, put it in assets/ and set venuePhoto in invitation.js,
+for example: venuePhoto: "assets/venue.jpg". No uploaded photos are stored by
+this website.
 
 MUSIC
 The default is an original, procedurally generated soft instrumental.
@@ -29,9 +24,10 @@ see the revealed date, decorative stars, and celebration message without flying
 particles. Background music continues during the celebration.
 
 VENUE
-Once confirmed, update the venue name/address in index.html and add the Google
-Maps URL to directionsUrl in invitation.js. Directions remain hidden until then.
-Also update the LOCATION and DESCRIPTION fields in the calendar export.
+The venue is Paradise Grand Hotel & Resort in Etawah. Its Google Maps URL is
+configured in directionsUrl in invitation.js. Update the venue name/address in
+index.html and the LOCATION and DESCRIPTION fields in the calendar export if
+the details change.
 
 FREE HOSTING
 Upload index.html, invitation.css, invitation.js, and the entire assets/
@@ -41,10 +37,10 @@ The resulting website and repository files are public; include only photos and
 details you are comfortable sharing. No custom domain is required.
 
 ASSETS
-Floral artwork and the animated ring-exchange scene were drawn for this
-invitation. The hero loops through the groom reaching for the bride's hand,
-placing a ring, and a diamond sparkle. It uses SVG/CSS rather than a paid
-animation service, and respects the visitor's reduced-motion preference.
+Floral artwork is included with this invitation. The hero layers the
+user-provided couple portrait cutout in assets/couple-cutout.png over the
+illustrated floral arch in assets/couple-arch.svg. The original portrait
+remains in assets/couple-portrait.png.
 Great Vibes and Cormorant Garamond are freely licensed fonts from google/fonts;
 their SIL Open Font License notices are included alongside the font files.
 No artwork or recordings from the reference invitation were copied.
