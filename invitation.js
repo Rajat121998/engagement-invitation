@@ -2,7 +2,7 @@
 
 // Use relative asset paths so the invitation also works under a GitHub Pages project URL.
 const invitationMedia = {
-  venuePhoto: "",
+  venuePhoto: "assets/paradise-grand-hotel.png",
   musicFile: "", // Empty uses the original instrumental; set to "assets/music.mp3" to replace it.
   directionsUrl: "https://maps.app.goo.gl/Fcgsg5evXfxWjUko7"
 };
@@ -215,7 +215,7 @@ const invitationMedia = {
     }
   }
 
-  const eventTimestamp = Date.parse("2027-01-22T14:00:00+05:30");
+  const eventTimestamp = Date.parse("2027-01-22T13:00:00+05:30");
   const units = ["days", "hours", "minutes", "seconds"].map(byId);
   function updateCountdown() {
     const remaining = Math.max(0, Math.floor((eventTimestamp - Date.now()) / 1000));
@@ -237,7 +237,7 @@ const invitationMedia = {
   byId("calendar-button").hidden = false;
   byId("calendar-button").addEventListener("click", () => {
     const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
-    const calendar = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Rajat and Shruti//Engagement//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:rajat-shruti-engagement-20270122@invitation.local", "DTSTAMP:" + stamp, "DTSTART:20270122T083000Z", "SUMMARY:Rajat Gupta & Shruti - Engagement", "LOCATION:Paradise Grand Hotel & Resort, Etawah", "DESCRIPTION:Engagement ceremony at 2 PM IST at Paradise Grand Hotel & Resort, Etawah.", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
+    const calendar = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Rajat and Shruti//Engagement//EN", "CALSCALE:GREGORIAN", "BEGIN:VEVENT", "UID:rajat-shruti-engagement-20270122@invitation.local", "DTSTAMP:" + stamp, "DTSTART:20270122T073000Z", "SUMMARY:Rajat Gupta & Shruti - Engagement", "LOCATION:Paradise Grand Hotel & Resort, Etawah", "DESCRIPTION:Engagement ceremony at 1 PM IST at Paradise Grand Hotel & Resort, Etawah.", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
     const url = URL.createObjectURL(new Blob([calendar], { type: "text/calendar;charset=utf-8" }));
     const link = document.createElement("a");
     link.href = url;
@@ -302,8 +302,8 @@ const invitationMedia = {
     if (revealed) return;
     revealed = true;
     scratchCard.classList.add("revealed");
-    byId("reveal-date").textContent = "22 January 2027 · 2:00 PM IST";
-    byId("reveal-date").setAttribute("aria-label", "Date revealed: 22 January 2027 at 2 PM IST");
+    byId("reveal-date").textContent = "22 January 2027 · 1:00 PM IST";
+    byId("reveal-date").setAttribute("aria-label", "Date revealed: 22 January 2027 at 1 PM IST");
     if (celebrate) {
       byId("reveal-message").hidden = false;
       celebrateDate();
