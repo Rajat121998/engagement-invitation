@@ -3,7 +3,7 @@
 // Use relative asset paths so the invitation also works under a GitHub Pages project URL.
 const invitationMedia = {
   venuePhoto: "assets/paradise-grand-hotel.png",
-  musicFile: "", // Empty uses the original instrumental; set to "assets/music.mp3" to replace it.
+  musicFile: "assets/raabta-piano-levels.mp3",
   directionsUrl: "https://maps.app.goo.gl/Fcgsg5evXfxWjUko7"
 };
 
