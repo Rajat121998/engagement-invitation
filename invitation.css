@@ -128,7 +128,9 @@ h2 { font-size: clamp(36px, 6vw, 53px); font-weight: 500; color: var(--wine); li
 .event-info .hindi-title { font-size: 15px; color: #9b7478; margin: 0 0 24px; }
 .event-info .button { margin-top: 18px; margin-right: 10px; }
 .venue-error { margin: 8px 0; font: 12px/1.6 Arial, sans-serif; color: #913c48; max-width: 300px; }
-.closing { position: relative; overflow: hidden; background: linear-gradient(#fffaf3, #f4ded8); text-align: center; padding: 75px 24px 60px; }
+.closing { position: relative; overflow: hidden; background: linear-gradient(180deg, #f2dfdb 0%, #fffaf3 24%, #f4ded8 100%); text-align: center; padding: 88px 24px 60px; }
+.closing::before { content: ""; position: absolute; top: 0; left: 50%; width: min(72%, 520px); height: 1px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, #b89255a8 18%, #b89255a8 82%, transparent); }
+.closing::after { content: "✦"; position: absolute; top: -11px; left: 50%; transform: translateX(-50%); padding: 0 14px; background: #f2dfdb; color: var(--gold); font-size: 16px; }
 .closing .flower { opacity: .7; width: 270px; }
 .closing-inner { position: relative; z-index: 1; max-width: 630px; margin: 0 auto; }
 .closing h2 { font-size: 38px; }
