@@ -195,25 +195,6 @@ const invitationMedia = {
     }
   }
 
-  const eventTimestamp = Date.parse("2027-01-22T13:00:00+05:30");
-  const units = ["days", "hours", "minutes", "seconds"].map(byId);
-  function updateCountdown() {
-    const remaining = Math.max(0, Math.floor((eventTimestamp - Date.now()) / 1000));
-    const values = [Math.floor(remaining / 86400), Math.floor(remaining % 86400 / 3600), Math.floor(remaining % 3600 / 60), remaining % 60];
-    units.forEach((element, index) => { element.textContent = String(values[index]).padStart(2, "0"); });
-    if (remaining === 0) {
-      byId("countdown").hidden = true;
-      byId("countdown-title").textContent = "Our forever has begun";
-      byId("countdown-message").lang = "en";
-      byId("countdown-message").textContent = "Thank you for your love and blessings as we begin this new chapter.";
-    }
-    return remaining > 0;
-  }
-  byId("countdown-section").hidden = false;
-  if (updateCountdown()) {
-    const interval = setInterval(() => { if (!updateCountdown()) clearInterval(interval); }, 1000);
-  }
-
   byId("calendar-button").hidden = false;
   byId("calendar-button").addEventListener("click", () => {
     const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
