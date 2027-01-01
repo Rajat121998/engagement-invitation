@@ -2,7 +2,6 @@
 
 // Use relative asset paths so the invitation also works under a GitHub Pages project URL.
 const invitationMedia = {
-  venuePhoto: "assets/paradise-grand-hotel.png",
   musicFile: "assets/raabta-piano-levels.mp3",
   directionsUrl: "https://maps.app.goo.gl/Fcgsg5evXfxWjUko7"
 };
@@ -183,25 +182,6 @@ const invitationMedia = {
     }
   });
 
-  for (const [kind, path] of [["venue", invitationMedia.venuePhoto]]) {
-    if (!path) continue;
-    const photo = byId(kind + "-photo");
-    photo.loading = "eager";
-    photo.addEventListener("load", () => {
-      photo.hidden = false;
-      byId(kind + "-placeholder").hidden = true;
-      byId(kind + "-error").hidden = true;
-    });
-    photo.addEventListener("error", () => {
-      photo.hidden = true;
-      byId(kind + "-placeholder").hidden = false;
-      const error = byId(kind + "-error");
-      error.textContent = "This photo could not be loaded. Please check its file path.";
-      error.hidden = false;
-      console.error("Invitation photo could not be loaded:", kind, path);
-    });
-    photo.src = path;
-  }
   if (invitationMedia.directionsUrl) {
     try {
       const url = new URL(invitationMedia.directionsUrl, location.href);
@@ -209,8 +189,8 @@ const invitationMedia = {
       byId("directions-link").href = url.href;
       byId("directions-link").hidden = false;
     } catch (error) {
-      byId("venue-error").textContent = "The directions link is invalid. Please provide a complete HTTP or HTTPS address.";
-      byId("venue-error").hidden = false;
+      byId("directions-error").textContent = "The directions link is invalid. Please provide a complete HTTP or HTTPS address.";
+      byId("directions-error").hidden = false;
       console.error("Invalid directions link:", invitationMedia.directionsUrl, error);
     }
   }
