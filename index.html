@@ -18,13 +18,6 @@
           <circle cx="5" cy="24" r="2"/><circle cx="175" cy="24" r="2"/>
         </g>
       </symbol>
-      <symbol id="rings" viewBox="0 0 150 105">
-        <g fill="none" stroke="currentColor" stroke-width="3">
-          <circle cx="52" cy="64" r="31"/><circle cx="99" cy="64" r="31"/>
-          <circle cx="52" cy="64" r="26" stroke-width=".6"/><circle cx="99" cy="64" r="26" stroke-width=".6"/>
-          <path d="m88 22 11-12 11 12-11 13Zm0 0h22m-11-12v25M42 20l-5-9m19 7 3-9m-32 22-8-5M129 50l7-4m-5 25 8 2"/>
-        </g>
-      </symbol>
       <symbol id="calendar" viewBox="0 0 24 24">
         <g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2v6m8-6v6m-9 7h3m4 0h3m-10 3h3"/></g>
       </symbol>
@@ -59,7 +52,7 @@
   <main class="invitation" id="invitation">
     <nav class="navigation" aria-label="Invitation sections">
       <a class="nav-monogram script" href="#home" aria-label="Rajat and Shruti, home">R &amp; S</a>
-      <div class="nav-links"><a href="#celebration">Celebration</a><a href="#venue">Venue</a></div>
+      <div class="nav-links"><a href="#celebration">Celebration &amp; venue</a></div>
     </nav>
     <section class="hero" id="home" aria-labelledby="couple-names">
       <img class="flower tl" src="assets/florals.svg" alt="">
@@ -102,18 +95,29 @@
 
     <section class="section details-section" id="celebration" aria-labelledby="celebration-title">
       <div class="section-heading" data-reveal><p class="script">Let the celebrations begin</p><h2 id="celebration-title">Our engagement day</h2><p>A celebration of love, laughter, and your blessings.</p></div>
-      <article class="event-card" data-reveal>
-        <div class="event-art" aria-hidden="true">
-          <img class="flower bl" src="assets/florals.svg" alt="">
-          <img class="flower tr" src="assets/florals.svg" alt="">
-          <div class="ring-scene"><svg class="rings"><use href="#rings"/></svg><p class="script">A promise of forever</p></div>
+      <article class="venue-card" data-reveal>
+        <div class="venue-window">
+          <div class="venue-placeholder" id="venue-placeholder">
+            <svg viewBox="0 0 360 210" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M24 188h312M55 188V95h64v93m122 0V95h64v93M119 188V65h122v123M149 188v-47a31 31 0 0 1 62 0v47M149 65c0-36 31-50 31-50s31 14 31 50M48 95l39-26 39 26m108 0 39-26 39 26M136 65h88M180 15V4m-6 9h12"/>
+                <path d="M68 128h38m-38 16h38m148-16h38m-38 16h38M137 86h86"/>
+                <path d="M79 188v-23a8 8 0 0 1 16 0v23m170 0v-23a8 8 0 0 1 16 0v23"/>
+              </g>
+              <g fill="currentColor" opacity=".13"><path d="M119 188V65h122v123h-30v-47a31 31 0 0 0-62 0v47Z"/><path d="M55 188V95h64v93Zm186 0V95h64v93Z"/></g>
+            </svg>
+            <p>VENUE PHOTO</p>
+          </div>
+          <img class="photo" id="venue-photo" alt="Paradise Grand Hotel &amp; Resort, the engagement venue in Etawah" hidden loading="lazy">
         </div>
-        <div class="event-info">
+        <div class="venue-info">
           <p class="eyebrow">Save the date</p><h3>Engagement Ceremony</h3><p class="hindi-title" lang="hi">सगाई समारोह</p>
           <div class="detail-row"><svg aria-hidden="true"><use href="#calendar"/></svg><div><p><time datetime="2027-01-22">22 January 2027</time></p><small lang="hi">२२ जनवरी २०२७</small></div></div>
           <div class="detail-row"><svg aria-hidden="true"><use href="#clock"/></svg><div><p><time datetime="2027-01-22T13:00:00+05:30">1:00 PM IST</time></p><small lang="hi">दोपहर १ बजे</small></div></div>
           <div class="detail-row"><svg aria-hidden="true"><use href="#pin"/></svg><div><p>Paradise Grand Hotel &amp; Resort</p><small>Etawah</small></div></div>
           <button class="button" id="calendar-button" type="button" hidden><span aria-hidden="true">＋</span> Add to calendar</button>
+          <a class="button secondary" id="directions-link" hidden target="_blank" rel="noopener noreferrer">Get directions</a>
+          <p class="photo-error" id="venue-error" role="status" hidden></p>
         </div>
       </article>
     </section>
@@ -134,34 +138,6 @@
         <div><strong id="days">00</strong><span>Days</span></div><div><strong id="hours">00</strong><span>Hours</span></div><div><strong id="minutes">00</strong><span>Minutes</span></div><div><strong id="seconds">00</strong><span>Seconds</span></div>
       </div>
       <p class="countdown-message" id="countdown-message" lang="hi">आपके साथ इस खुशी को बाँटने का इंतज़ार है।</p>
-    </section>
-
-    <section class="section venue-section" id="venue" aria-labelledby="venue-title">
-      <div class="section-heading" data-reveal><p class="script">Join us here</p><h2 id="venue-title">The venue</h2><p>We look forward to celebrating with you at Paradise Grand Hotel &amp; Resort in Etawah.</p></div>
-      <article class="venue-card" data-reveal>
-        <div class="venue-window">
-          <div class="venue-placeholder" id="venue-placeholder">
-            <svg viewBox="0 0 360 210" aria-hidden="true">
-              <g fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M24 188h312M55 188V95h64v93m122 0V95h64v93M119 188V65h122v123M149 188v-47a31 31 0 0 1 62 0v47M149 65c0-36 31-50 31-50s31 14 31 50M48 95l39-26 39 26m108 0 39-26 39 26M136 65h88M180 15V4m-6 9h12"/>
-                <path d="M68 128h38m-38 16h38m148-16h38m-38 16h38M137 86h86"/>
-                <path d="M79 188v-23a8 8 0 0 1 16 0v23m170 0v-23a8 8 0 0 1 16 0v23"/>
-              </g>
-              <g fill="currentColor" opacity=".13"><path d="M119 188V65h122v123h-30v-47a31 31 0 0 0-62 0v47Z"/><path d="M55 188V95h64v93Zm186 0V95h64v93Z"/></g>
-            </svg>
-            <p>VENUE PHOTO · TO BE ADDED</p>
-          </div>
-          <img class="photo" id="venue-photo" alt="Paradise Grand Hotel &amp; Resort, the engagement venue in Etawah" hidden loading="lazy">
-        </div>
-        <div class="venue-info">
-          <p class="eyebrow">Engagement venue</p><h3>Paradise Grand Hotel &amp; Resort</h3>
-          <p class="venue-note">Etawah <span lang="hi">· इटावा</span></p>
-          <p lang="hi">यहाँ आपका स्वागत है।</p>
-          <p class="venue-note">22 January 2027 · 1:00 PM IST</p>
-          <a class="button secondary" id="directions-link" hidden target="_blank" rel="noopener noreferrer">Get directions</a>
-          <p class="photo-error" id="venue-error" role="status" hidden></p>
-        </div>
-      </article>
     </section>
 
     <footer class="closing">
