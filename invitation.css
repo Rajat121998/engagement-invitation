@@ -171,6 +171,7 @@ noscript p { text-align: center; padding: 15px; font: 13px/1.8 Arial, sans-serif
   .hero .flower { width: 250px; }
   .hero .flower.tl { left: -100px; top: -60px; }
   .hero .flower.tr { right: -100px; top: -60px; }
+  .seal .script { font-size: 23px; transform: translateY(4px); }
   .hero-art { margin-top: 2px; }
   .hero-artwork { width: min(100%, 320px); }
   .hero-art figcaption { font-size: 21px; margin-top: 0; }
